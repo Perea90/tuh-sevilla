@@ -1,0 +1,136 @@
+/* Base */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    background: #f6f7f9;
+    color: #111;
+  }
+  
+  a {
+    color: #0b5fff;
+  }
+  
+  a:focus-visible {
+    outline: 3px solid #0b5fff;
+    outline-offset: 2px;
+  }
+  
+  /* Hero (cabecera con imagen) */
+  .hero-header {
+    background-image: url("img/sevilla.jpeg");
+    background-size: cover;
+    background-position: center;
+    height: 320px;
+    position: relative;
+    color: #fff;
+  }
+  
+  .hero-overlay {
+    background: rgba(0, 0, 0, 0.55);
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+  }
+  
+  .hero-header h1 {
+    font-size: 42px;
+    margin: 0;
+  }
+  
+  .hero-header p {
+    font-size: 18px;
+    margin: 10px 0 0;
+    opacity: 0.95;
+  }
+  
+  /* Navegación */
+  nav {
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+    padding: 10px 20px;
+  }
+  
+  nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  
+  nav a {
+    text-decoration: none;
+    padding: 8px 10px;
+    border-radius: 8px;
+  }
+  
+  nav a:hover {
+    background: #eef3ff;
+  }
+  
+  /* Layout */
+  .layout {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  
+  main {
+    background: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    padding: 16px;
+  }
+  
+  aside {
+    background: #f0f2f5;
+    border-left: 4px solid #0b5fff;
+    border-radius: 12px;
+    padding: 16px;
+  }
+  
+  /* Contenido */
+  section {
+    margin-bottom: 18px;
+  }
+  
+  article {
+    padding: 12px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    margin-top: 12px;
+  }
+  
+  article a {
+    display: inline-block;
+    margin-top: 8px;
+  }
+  
+  /* Footer */
+  footer {
+    background: #111;
+    color: #fff;
+    padding: 16px 20px;
+    margin-top: 20px;
+  }
+  
+  footer a {
+    color: #cfe0ff;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .layout {
+      grid-template-columns: 1fr;
+    }
+  
+    nav ul {
+      gap: 8px;
+    }
+  }

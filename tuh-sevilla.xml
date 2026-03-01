@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<tuh-sevilla>
+
+  <alojamientos>
+
+    <alojamiento codigo="UAE" activo="true">
+      <nombre>Utrera Apartments Experience</nombre>
+      <tipos>
+        <tipo>apartamento</tipo>
+        <tipo>turistico</tipo>
+      </tipos>
+      <capacidad>4</capacidad>
+      <estado>disponible</estado>
+      <ubicacion>
+        <ciudad>Utrera</ciudad>
+        <direccion>Calle EjemploUtrera 123</direccion>
+      </ubicacion>
+    </alojamiento>
+
+    <alojamiento codigo="SSE" activo="true">
+      <nombre>Sevilla Studio Experience</nombre>
+      <tipos>
+        <tipo>estudio</tipo>
+      </tipos>
+      <capacidad>2</capacidad>
+      <estado>reservado</estado>
+      <ubicacion>
+        <ciudad>Sevilla</ciudad>
+        <direccion>Calle Centro 45</direccion>
+      </ubicacion>
+    </alojamiento>
+
+    <alojamiento codigo="SAE" activo="false">
+      <nombre>Sevilla Apartments Experience</nombre>
+      <tipos>
+        <tipo>apartamento</tipo>
+        <tipo>familiar</tipo>
+      </tipos>
+      <capacidad>6</capacidad>
+      <estado>mantenimiento</estado>
+      <ubicacion>
+        <ciudad>Sevilla</ciudad>
+        <direccion>Avenida Principal 8</direccion>
+      </ubicacion>
+    </alojamiento>
+
+  </alojamientos>
+
+</tuh-sevilla>
